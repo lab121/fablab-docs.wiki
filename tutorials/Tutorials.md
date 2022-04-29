@@ -1,3 +1,3 @@
 Indice dei Tutorials
 
-- [Stampante 3D](tutorial3d.md)
+- [[Stampante 3D|tutorial3d]]
