@@ -1,5 +1,5 @@
 - Panoramica
-- [Tutorials](Tutorials.md)
-  - Stampanti 3D 
+- [Tutorials](Tutorials)
+  - [Stampanti 3D](tutorials3d) 
     - Creality
       - Scacchiera
