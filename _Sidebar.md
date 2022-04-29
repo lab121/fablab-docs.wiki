@@ -2,4 +2,4 @@
 - [Tutorials](Tutorials)
   - [Stampanti 3D](tutorial3d) 
     - Creality
-      - Scacchiera
+      - [Scacchi](scacchi)
