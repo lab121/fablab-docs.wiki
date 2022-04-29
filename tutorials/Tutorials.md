@@ -1,3 +1,14 @@
-Indice dei Tutorials
+Indice dei Tutorial
 
-- [Stampante 3D](tutorial3d)
+# Stampanti 3D #
+
+- Creality CR-10 Smart 
+  - [Scacchi](scacchi)
+
+# CNC #
+
+TODO
+
+# Laser Cut #
+
+TODO
