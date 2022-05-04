@@ -24,3 +24,24 @@
     - Rhinoceros 5
     - RICOH Driver Utility
     - Intel Rapid Storage Enterprise
+
+# FABLABAL-PC
+
+- Specifiche:
+    - Modello: DELL Precision T1700
+    - CPU: Intel(R) Xeon(R) CPU E3-1220 @ 3.10 GHz
+    - RAM: 8.0 GB
+    - GPU: AMD FirePro V4900 (FireGL V) Graphics Adapter @ 2.0 GB
+    - Sistema Operativo: Windows 7 Professional, 64 bit, x64
+
+- Applicazioni installate:
+    - 3D Editor
+    - 3D Engrave
+    - Arduino
+    - CCleaner
+    - ClickMILL
+    - Dr. Engrave
+    - Novabench
+    - Rhinoceros 5
+    - SRP Player
+    - Virtual MODELA
