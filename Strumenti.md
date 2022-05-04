@@ -45,3 +45,4 @@
     - Rhinoceros 5
     - SRP Player
     - Virtual MODELA
+    - VPanel
