@@ -1,10 +1,10 @@
 # Creality CR-10 Smart #
 
-<img src="https://github.com/lab121/fablab-docs/blob/main/img/crealityCR10Smart.jpeg" width="500">
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/crealityCR10Smart.jpeg" width="500"></p>
 
 # FabLab-tower-PC
 
-<img src=https://github.com/lab121/fablab-docs/blob/main/img/photo-fablab-tower.jpg width="500">
+<p align="center"><img src=https://github.com/lab121/fablab-docs/blob/main/img/photo-fablab-tower.jpg width="500"></p>
 
 - Specifiche:
     - Modello: DELL Precision T5810
