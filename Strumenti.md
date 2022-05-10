@@ -8,6 +8,7 @@ Modello: **Creality CR-10 Smart**
     - TODO
 
 Web: https://www.creality.com/products/creality-cr-10-smart-3d-printer
+
 Manuale: Disponibile nel `Fablab` in fromato cartaceo oppure online [qua](https://www.creality.com/pages/download-cr-10-smart?spm=..product.nav_link_store_1.1) 
 
 ## Tutorial ##
@@ -24,6 +25,7 @@ Modello: **Sharebot Next Generation**
   - TODO
 
 Web: 
+
 Manuale:
 # Fresa CNC #
 
@@ -35,6 +37,7 @@ Modello: **Sharebot Next Generation**
   - TODO
 
 Web: 
+
 Manuale:
 # Laser CUT #
 
@@ -46,6 +49,7 @@ Modello: **TODO**
   - TODO
 
 Web: 
+
 Manuale:
 
 # Plotter da Taglio#
