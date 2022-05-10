@@ -2,6 +2,22 @@
 
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/crealityCR10Smart.jpeg" width="500"></p>
 
+# Sharebot Stampante 3D #
+
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/stampante3dSharebot.jpeg" width="500"></p>
+
+# Fresa CNC #
+
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/fresacnc.jpeg" width="500"></p>
+
+# Laser CUT #
+
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut.jpeg" width="500"></p>
+
+# Plotter da Taglio #
+
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/plotterdataglio.jpeg" width="500"></p>
+
 # FabLab-tower-PC
 
 <p align="center"><img src=https://github.com/lab121/fablab-docs/blob/main/img/photo-fablab-tower.jpg width="500"></p>
@@ -44,3 +60,4 @@
     - SRP Player
     - Virtual MODELA
     - VPanel
+
