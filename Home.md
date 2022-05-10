@@ -1,3 +1,3 @@
-Questo è il wiki del FabLab di Alessandria, per iniziare vai all'indice:
+Questo è il wiki del FabLab di Alessandria. E' nostro intento raccogliere qua tutta la documentazione per utilizzare il fablab. E' un wiki quindi può essere aggiornato da ogni volenteroso/a. Per iniziare vai all'indice: 
 
 - [Indice](Indice)
