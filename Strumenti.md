@@ -1,20 +1,56 @@
 # Creality CR-10 Smart #
 
+Modello: **Creality CR-10 Smart**
+
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/crealityCR10Smart.jpeg" width="500"></p>
+
+- Specifiche:
+    - TODO
+
+Web: https://www.creality.com/products/creality-cr-10-smart-3d-printer
+Manuale: Disponibile nel `Fablab` in fromato cartaceo oppure online [qua](https://www.creality.com/pages/download-cr-10-smart?spm=..product.nav_link_store_1.1) 
+
+## Tutorial ##
+
+[Pagina dei Tutorial](Tutorials#stampanti-3d)
 
 # Sharebot Stampante 3D #
 
+Modello: **Sharebot Next Generation**
+
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/stampante3dSharebot.jpeg" width="500"></p>
 
+- Specifiche:
+  - TODO
+
+Web: 
+Manuale:
 # Fresa CNC #
+
+Modello: **Sharebot Next Generation**
 
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/fresacnc.jpeg" width="500"></p>
 
+- Specifiche:
+  - TODO
+
+Web: 
+Manuale:
 # Laser CUT #
+
+Modello: **TODO**
 
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut.jpeg" width="500"></p>
 
-# Plotter da Taglio #
+- Specifiche:
+  - TODO
+
+Web: 
+Manuale:
+
+# Plotter da Taglio#
+
+Modello: **Graphtech**
 
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/plotterdataglio.jpeg" width="500"></p>
 
