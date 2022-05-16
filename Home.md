@@ -36,6 +36,6 @@ In questo caso ci si appoggia a Google Drive, prima di tutto si deve richiedere 
 
 dove `123456abcdef` è la stringa generata da google scegliendo la condivisione con link. Si aprirà quindi la pagina di GDrive (è Necessario essere loggati in Google) come mostrato qua:
 
-![](https://github.com/lab121/fablab-docs/blob/main/img/gdriveDir.png) 
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/gdriveDir.png" width="800"></p>
 
 
