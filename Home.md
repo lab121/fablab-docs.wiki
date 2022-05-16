@@ -12,7 +12,7 @@ Per chi sa usare `Git` si può clonare il codice e lavorare localmente per gli a
 
 ## Inserimento immagini ##
 
-E' possibile inserire immagini da web oppure con Git, in ogni caso va fatto andando nella cartella `img` e selezionando
+E' possibile inserire immagini da web oppure con Git, in ogni caso va fatto andando nella cartella `code` -> `img` e selezionando
 `upload file` per caricare l'immagine in GitHub:
 
 ![](https://github.com/lab121/fablab-docs/blob/main/img/caricaImmagine.png)
@@ -24,7 +24,9 @@ questo formato:
 
 nel caso in cui si voglia ridimensionare l'immagine la cosa si complica, la linea da aggiungere è:
 
-```<p align="center"><img src="link_immagine" width="500"></p>```
+```<p align="center"><img src="link_immagine" width="<dimensione>"></p>```
+
+dove per `<dimensione>` si intende la larghezza in pixel, ad esempio `500` è un buon compromesso per una immagine centrata
 
 ## Inserire dei file 3D o altri formati pesanti ##
 
@@ -32,6 +34,8 @@ In questo caso ci si appoggia a Google Drive, prima di tutto si deve richiedere 
 
 ```[nomedellink](https://drive.google.com/drive/folders/123456abcdef?usp=sharing)```
 
-dove `123456abcdef` è la stringa generata da google scegliendo la condivisione con link
+dove `123456abcdef` è la stringa generata da google scegliendo la condivisione con link. Si aprirà quindi la pagina di GDrive (è Necessario essere loggati in Google) come mostrato qua:
+
+[!](https://github.com/lab121/fablab-docs/blob/main/img/gdriveDir.png) 
 
 
