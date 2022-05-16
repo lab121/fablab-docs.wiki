@@ -35,3 +35,6 @@ In questo caso ci si appoggia a Google Drive, prima di tutto si deve richiedere 
 dove `123456abcdef` è la stringa generata da google scegliendo la condivisione con link
 
 
+## Suggerimenti ##
+
+Un trucchetto valido è aprire con il pulsante `Edit` le pagine esistenti e prendere spunto

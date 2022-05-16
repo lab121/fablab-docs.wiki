@@ -41,16 +41,18 @@ Web:
 Manuale:
 # Laser CUT #
 
-Modello: **TODO**
-
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut.jpeg" width="500"></p>
 
 - Specifiche:
-  - TODO
+  - Modello: WL 1920
+  - Area di Lavoro: 1200 x 900 x 500 mm
+  - Potenza: 120W Co2
+  - Materiali: Organici, Plastici. **Non** Organici 
+  - Formato files: `.dxf`, `.jpg`, `.png`
 
-Web: 
+- Manuale: https://www.ricami.piemonte.it/storage/allegati_prodotti//prodotto_1786_all_66_020719_manuale_laser_completo_lasercut_6.1.pdf  
 
-Manuale:
+Clicca per [iniziare](lasercut)
 
 # Plotter da Taglio#
 
