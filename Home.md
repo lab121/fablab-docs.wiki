@@ -12,5 +12,26 @@ Per chi sa usare `Git` si può clonare il codice e lavorare localmente per gli a
 
 ## Inserimento immagini ##
 
-TODO
+E' possibile inserire immagini da web oppure con Git, in ogni caso va fatto andando nella cartella `img` e selezionando
+`upload file` per caricare l'immagine in GitHub:
+
+![](https://github.com/lab121/fablab-docs/blob/main/img/caricaImmagine.png)
+
+Una volta che l'immagine è caricata si può copiare il suo link (es. `https://github.com/lab121/fablab-docs/blob/main/img/caricaImmagine.png` che per convenzione chiamerò `link_immagine`) e andando nella pagina del wiki dove si vuole inserire usare
+questo formato:
+
+`![](link_immagine)`
+
+nel caso in cui si voglia ridimensionare l'immagine la cosa si complica, la linea da aggiungere è:
+
+```<p align="center"><img src="link_immagine" width="500"></p>```
+
+## Inserire dei file 3D o altri formati pesanti ##
+
+In questo caso ci si appoggia a Google Drive, prima di tutto si deve richiedere al *Lab121* di essere aggiungi al GDrive condiviso. Poi si caricano i file nella cartella prescelta e si linka la cartella nel wiki, ad esempio per puntare ai file del progetto *Scacchi* in stampanti 3D si è usato:
+
+```[nomedellink](https://drive.google.com/drive/folders/123456abcdef?usp=sharing)```
+
+dove `123456abcdef` è la stringa generata da google scegliendo la condivisione con link
+
 
