@@ -4,9 +4,8 @@ Questo è il wiki del FabLab di Alessandria. E' nostro intento raccogliere qua t
 
 # Collabora #
 
-Per iniziare a collaborare ci si deve iscrivere a [GitHub](https://github.com/login) ed inviare il proprio `username` una mail a
-
-info@lab121.it 
+Per iniziare a collaborare ci si deve iscrivere a [GitHub](https://github.com/login) ed inviare il proprio `username` in una mail a
+info@lab121.it chiedendo di poter essere aggiunto al wiki del fablab.
 
 Per chi sa usare `Git` si può clonare il codice e lavorare localmente per gli altri si possono editare le pagine direttamente da web. Il wiki è scritto in un linguaggio chiamato MarkDown, molto semplice e standard. GitHub ha una documentazione specifica [qua](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
