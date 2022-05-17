@@ -4,7 +4,7 @@ Questo è il wiki del FabLab di Alessandria. E' nostro intento raccogliere qua t
 
 # Collabora #
 
-Per iniziare a collaborare ci si deve iscrivere a [GitHub](https://github.com/login) ed inviare una mail a
+Per iniziare a collaborare ci si deve iscrivere a [GitHub](https://github.com/login) ed inviare il proprio `username` una mail a
 
 info@lab121.it 
 
