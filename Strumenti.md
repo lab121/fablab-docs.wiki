@@ -60,6 +60,8 @@ Modello: **Graphtech**
 
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/plotterdataglio.jpeg" width="500"></p>
 
+---
+
 # FabLab-tower-PC
 
 <p align="center"><img src=https://github.com/lab121/fablab-docs/blob/main/img/photo-fablab-tower.jpg width="500"></p>
@@ -80,6 +82,8 @@ Modello: **Graphtech**
     - Rhinoceros 5
     - RICOH Driver Utility
     - Intel Rapid Storage Enterprise
+
+---
 
 # FABLABAL-PC
 
@@ -102,6 +106,8 @@ Modello: **Graphtech**
     - SRP Player
     - Virtual MODELA
     - VPanel
+
+---
 
 # PC-LASER
 
