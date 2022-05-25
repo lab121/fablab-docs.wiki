@@ -2,24 +2,85 @@
 
 Per accendere la laser Cut sono necessari questi passagi:
 
-1. Accendere il sistema di raffreddamento
-2. Accendere il compressore, aspettare che sia carico
-   (SUGGERIMENTO: Chiudere con le mani i due filtri per permettere alla valvola di chiudersi)
-3. Accendere le ventole di ariazione, pulsanti a muro
-4. Accendere la LaserCut
+- [Iniziare](#iniziare)
+  - [Accensione sistema di raffreddamento](#accensione-sistema-di-raffreddamento)
+  - [Accensione/Caricamento compressore](#accensionecaricamento-compressore)
+  - [Accensione Ventole di areazione](#accensione-ventole-di-areazione)
+  - [Accensione Lasercut](#accensione-lasercut)
+  - [Importare un progetto](#importare-un-progetto)
+  - [Parametri di configurazione LaserCut](#parametri-di-configurazione-lasercut)
+  - [Software Lasercut 5.3](#software-lasercut-53)
 
-### Accensione raffreddamento ###
+### Accensione sistema di raffreddamento ###
+
+Posizionato dietro la lasercut a destra: `CW-5000`
 
 ![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/lasercur_raffreddamento.png)
 
-### Accensione Lasercut ###
-
-![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/accensione.png)
 ### Accensione/Caricamento compressore ###
 
+Premere il pulsante rosso di accensione e aspettare che il compressore finisca di caricarsi. In alternativa 
+è sufficiente aspettare che il sistema raggiunga una pressione `>= 2 bar` (manometro posto sopra il display 
+della lasercut). Dovuto ad un problema del compressore (forse una perdita) si consiglia di chiudere con le dita i due fori posti in basso, sotto
+le valvole deumidificanti (TODO: aggiungere foto) del compressore di modo che la valvola possa chiudere. Basta tenerceli per 1 minuti circa.
+
+Compressore
+
 ![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/compressore.png)
+
+Manometro LaserCut
+
+![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/manometro.png)
+
+### Accensione Ventole di areazione ###
+
+Sono due pulsanti posti a muro a destra della lasercut, facili da riconoscere
+
+### Accensione Lasercut ###
+
+Pulsante **rosso**
+
+![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/accensione.png)
+
 ### Importare un progetto ###
 
+La LaseCut può leggere vari formati vettoriali, per lo più noi usiamo i formati `.dxf`, `.svg`, `.ecp` che si possono creare
+con software di grafica vettoriale tipo: `Adobe, Illustrator` (Windows/Mac), `InkScape` (Linux). 
 
+1. Una volta che il file è pronto si può copiare su di una chiavetta o Google Drive Condiviso e caricare nel [PC-LASER](strumenti#pc-laser). 
+2. Aprire il programma cliccando l'icona `Lasercur5.3` 
+3. File -> Open -> Seleziona il file
+4. Modifica parametri e/o layer, tipo di incisione
+5. Pulsante `Download` per caricare il progetto nella lasercut
+
+Prima di stampare è importante regolare bene la lasercut:
+
+![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/display.png)
+
+1. Posizionare bene il materiale e tenerlo fermo (con dei pesi o del nastro)
+2. Muovere il laser usando le freccette per posizionarlo nel punto di partenza dell'incisione
+3. Premere il punsante `Test` e vedere che il riquadro di incisione non fuoriesca dal materiale
+4. Quando si è pronti premere `Start` (In ogni momento si può premere `Pause`)
 
 ### Parametri di configurazione LaserCut ###
+
+### Software Lasercut 5.3 ###
+
+Nella visualizzazione del disegno, il `punto blu` indica il punto dove inizierà il laser ad incidere/tagliare
+
+Questi elencati sono alcuni dei comandi solitamente utilizzati prima di mandare in incisione un progetto. Per quanto riguarda la calibrazione del laser ci sono delle tabelle appese al muro dietro alla postazione PC.
+
+| Parametro  | Descrizione |
+| ------------- | ------------- |
+| Run Box  | Stessa cosa che pigiare `Test` nella lasercut |
+| Download  | carica progetto nella lasercut |
+| Tools -> Unite lines | Usato per unire le linee di contorno spezzate |
+| Laser -> Simulate | simula l'azione del laser, per poterlo vedere bene si consiglia di diminuire la velocità |
+
+Funzioni da sapere
+
+| Funzione  | Descrizione |
+| --------- | ------------- |
+| Sequenza | è l'ordine con cui vengono eseguiti i `layer` elencati in altro a destra, ordine va dall'alto al basso (top-down) |
+| Engrave  | incisione fatta dal laser |
+| Scan Gap | distanza tra le incisioni dell' `engrave` | 
