@@ -14,7 +14,7 @@ Per accendere la laser Cut sono necessari questi passagi:
 
 Posizionato dietro la lasercut a destra: `CW-5000`
 
-![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/lasercur_raffreddamento.png)
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/lasercur_raffreddamento.png"></p>
 
 ### Accensione/Caricamento compressore ###
 
@@ -25,11 +25,11 @@ le valvole deumidificanti (TODO: aggiungere foto) del compressore di modo che la
 
 Compressore
 
-![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/compressore.png)
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/compressore.png"></p>
 
 Manometro LaserCut
 
-![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/manometro.png)
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/manometro.png"></p>
 
 ### Accensione Ventole di areazione ###
 
@@ -39,7 +39,8 @@ Sono due pulsanti posti a muro a destra della lasercut, facili da riconoscere
 
 Pulsante **rosso**
 
-![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/accensione.png)
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/accensione.png"></p>
+
 
 ### Importare un progetto ###
 
@@ -54,7 +55,7 @@ con software di grafica vettoriale tipo: `Adobe, Illustrator` (Windows/Mac), `In
 
 Prima di stampare è importante regolare bene la lasercut:
 
-![](https://github.com/lab121/fablab-docs/blob/main/img/lasercut/display.png)
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/display.png"></p>
 
 1. Posizionare bene il materiale e tenerlo fermo (con dei pesi o del nastro)
 2. Muovere il laser usando le freccette per posizionarlo nel punto di partenza dell'incisione
