@@ -103,3 +103,46 @@ Modello: **Graphtech**
     - Virtual MODELA
     - VPanel
 
+# PC-LASER
+
+- Specifiche:
+    - Modello: DELL Precision T1700
+    - CPU: Intel(R) Xeon(R) CPU E3-1220 @ 3.10 GHz
+    - RAM: 8.0 GB
+    - GPU: AMD FirePro V4900 (FireGL V) Graphics Adapter @ 2.0 GB
+    - Sistema Operativo: Windows 7 Professional, 64 bit, x64
+
+
+
+- Applicazioni installate:
+    
+    - Adobe Creative Cloud
+    - Adobe Illustrator CC 2017
+    - Adobe Photoshop CC 2017
+    - Arduino 
+    - GIMP 2
+    - Google Drive
+    - Novabench
+    - Autodesk Fusion 360
+    - Blender
+    - CCleaner
+    - Corel CAPTURE 2018
+    - Corel Connect 2018
+    - Corel Font Manager 2018
+    - Corel PHOTO-PAINT 2018
+    - CorelDRAW 2018
+    - Duplexing Wizard
+    - Cura 2.4.0
+    - DJI NAZAM Assistant
+    - HD Tune Pro
+    - LightBurn
+    - Malwarebytes
+    - Pacchetto Office 2013 (Excel, Word, PowerPoint, OneNote, Lync, Publisher) 
+    - Rhino 6
+    - Rhinoceros 5
+    - Simplify3D Software
+    - Pacchetto Sketchup (LayOut, SketchUp, Style Builder)
+    - Slic3r
+    - WinRAR
+
+ ---
