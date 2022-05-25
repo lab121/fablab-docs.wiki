@@ -8,7 +8,6 @@ Per accendere la laser Cut sono necessari questi passagi:
   - [Accensione Ventole di areazione](#accensione-ventole-di-areazione)
   - [Accensione Lasercut](#accensione-lasercut)
   - [Importare un progetto](#importare-un-progetto)
-  - [Parametri di configurazione LaserCut](#parametri-di-configurazione-lasercut)
   - [Software Lasercut 5.3](#software-lasercut-53)
 
 ### Accensione sistema di raffreddamento ###
@@ -61,8 +60,6 @@ Prima di stampare è importante regolare bene la lasercut:
 2. Muovere il laser usando le freccette per posizionarlo nel punto di partenza dell'incisione
 3. Premere il punsante `Test` e vedere che il riquadro di incisione non fuoriesca dal materiale
 4. Quando si è pronti premere `Start` (In ogni momento si può premere `Pause`)
-
-### Parametri di configurazione LaserCut ###
 
 ### Software Lasercut 5.3 ###
 
