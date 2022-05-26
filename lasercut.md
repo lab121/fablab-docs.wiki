@@ -44,8 +44,9 @@ Pulsante **rosso**
 
 ### Importare un progetto ###
 
-La LaseCut può leggere vari formati vettoriali, per lo più noi usiamo i formati `.dxf`, `.svg`, `.ecp` che si possono creare
-con software di grafica vettoriale tipo: `Adobe, Illustrator` (Windows/Mac), `InkScape` (Linux). 
+Il software della LaseCut può Importare vari formati vettoriali, per lo più noi usiamo i formati `.dxf`, `.svg` che si possono creare
+con software di grafica vettoriale tipo: `Adobe, Illustrator` (Windows/Mac), `InkScape` (Linux). Inoltre può aprire i file di tipo `.ecp` che sono 
+il formato specifico del software [lasercut5.3](#software-lasercut-53)
 
 1. Una volta che il file è pronto si può copiare su di una chiavetta o Google Drive Condiviso e caricare nel [PC-LASER](strumenti#pc-laser). 
 2. Aprire il programma cliccando l'icona `Lasercur5.3` 
@@ -66,6 +67,9 @@ Prima di stampare è importante regolare bene la lasercut:
 
 ### Software Lasercut 5.3 ###
 
+<p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/software.png"></p>
+
+Questo è il software specifico della lasercut, in grado di interfacciarsi con essa e anche di eseguire comandi.
 Nella visualizzazione del disegno, il `punto blu` indica il punto dove inizierà il laser ad incidere/tagliare
 
 Questi elencati sono alcuni dei comandi solitamente utilizzati prima di mandare in incisione un progetto. Per quanto riguarda la calibrazione del laser ci sono delle tabelle appese al muro dietro alla postazione PC.
