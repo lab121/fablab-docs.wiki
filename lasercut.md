@@ -49,9 +49,11 @@ con software di grafica vettoriale tipo: `Adobe, Illustrator` (Windows/Mac), `In
 
 1. Una volta che il file è pronto si può copiare su di una chiavetta o Google Drive Condiviso e caricare nel [PC-LASER](strumenti#pc-laser). 
 2. Aprire il programma cliccando l'icona `Lasercur5.3` 
-3. File -> Open -> Seleziona il file
+3. File -> Import -> Seleziona il file -> Open
 4. Modifica parametri e/o layer, tipo di incisione
-5. Pulsante `Download` per caricare il progetto nella lasercut
+5. Pulsante `Download Current` per caricare il progetto nella lasercut 
+6. Premi `Dell All` per eliminare gli altri progetti dalla lasercut
+7. Premi ora `Download Current`
 
 Prima di stampare è importante regolare bene la lasercut:
 
