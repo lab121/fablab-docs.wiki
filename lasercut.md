@@ -10,13 +10,13 @@ Per accendere la laser Cut sono necessari questi passagi:
   - [Importare un progetto](#importare-un-progetto)
   - [Software Lasercut 5.3](#software-lasercut-53)
 
-### Accensione sistema di raffreddamento ###
+## Accensione sistema di raffreddamento ##
 
 Posizionato dietro la lasercut a destra: `CW-5000`
 
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/lasercur_raffreddamento.png"></p>
 
-### Accensione/Caricamento compressore ###
+## Accensione/Caricamento compressore ##
 
 Premere il pulsante rosso di accensione e aspettare che il compressore finisca di caricarsi. In alternativa 
 è sufficiente aspettare che il sistema raggiunga una pressione `>= 2 bar` (manometro posto sopra il display 
@@ -31,7 +31,7 @@ Manometro LaserCut
 
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/manometro.png"></p>
 
-### Accensione Ventole di areazione ###
+## Accensione Ventole di areazione ##
 
 Sono due pulsanti posti a muro a destra della lasercut, facili da riconoscere
 
@@ -42,7 +42,7 @@ Pulsante **rosso**
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/accensione.png"></p>
 
 
-### Importare un progetto ###
+## Importare un progetto ##
 
 Il software della LaseCut può Importare vari formati vettoriali, per lo più noi usiamo i formati `.dxf`, `.svg` che si possono creare
 con software di grafica vettoriale tipo: `Adobe, Illustrator` (Windows/Mac), `InkScape` (Linux). Inoltre può aprire i file di tipo `.ecp` che sono 
@@ -65,7 +65,7 @@ Prima di stampare è importante regolare bene la lasercut:
 3. Premere il punsante `Test` e vedere che il riquadro di incisione non fuoriesca dal materiale
 4. Quando si è pronti premere `Start` (In ogni momento si può premere `Pause`)
 
-### Software Lasercut 5.3 ###
+## Software Lasercut 5.3 ##
 
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/software.png"></p>
 
