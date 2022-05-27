@@ -37,7 +37,7 @@ Sono due pulsanti posti a muro a destra della lasercut, facili da riconoscere
 
 ### Accensione Lasercut ###
 
-Pulsante **rosso**
+E' sufficiente girare la chiave di accensione verso destra
 
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/accensione.png"></p>
 
@@ -60,7 +60,7 @@ Prima di stampare è importante regolare bene la lasercut:
 
 <p align="center"><img src="https://github.com/lab121/fablab-docs/blob/main/img/lasercut/display.png"></p>
 
-1. Posizionare bene il materiale e tenerlo fermo (con dei pesi o del nastro)
+1. Posizionare bene il materiale e tenerlo fermo (con dei pesi o del nastro) solo nel caso in cui sia del materiale leggero, questo perché all'interno della lasercut il compressore fa muovere l'aria per rimuovere i fumi.
 2. Muovere il laser usando le freccette per posizionarlo nel punto di partenza dell'incisione
 3. Premere il punsante `Test` e vedere che il riquadro di incisione non fuoriesca dal materiale
 4. Quando si è pronti premere `Start` (In ogni momento si può premere `Pause`)
