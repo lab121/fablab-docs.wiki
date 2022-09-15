@@ -18,10 +18,7 @@ Posizionato dietro la lasercut a destra: `CW-5000`
 
 ## Accensione/Caricamento compressore ##
 
-Premere il pulsante rosso di accensione e aspettare che il compressore finisca di caricarsi. In alternativa 
-è sufficiente aspettare che il sistema raggiunga una pressione `>= 2 bar` (manometro posto sopra il display 
-della lasercut). Dovuto ad un problema del compressore (forse una perdita) si consiglia di chiudere con le dita i due fori posti in basso, sotto
-le valvole deumidificanti (TODO: aggiungere foto) del compressore di modo che la valvola possa chiudere. Basta tenerceli per 1 minuti circa.
+Premere il pulsante rosso di accensione e aspettare che il compressore finisca di caricarsi. Si consiglia di chiudere con le dita i due fori posti in basso, sotto le valvole deumidificanti (TODO: aggiungere foto) del compressore di modo che la valvola possa chiudere. Basta tenerceli per 1 minuti circa. Anche se il manometro nella lasercut segna 0 non preoccuparsi, questo manometro funziona solo quando il laser è in funzione. 
 
 Compressore
 
