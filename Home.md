@@ -1,6 +1,6 @@
 Questo è il wiki del FabLab di Alessandria. E' nostro intento raccogliere qua tutta la documentazione per utilizzare il fablab. E' un wiki quindi può essere aggiornato da ogni volenteroso/a. Per iniziare vai all'indice: 
 
-se vuoi saperne di più su cosa è un fablab clicca [qua](https://www.lab121.org/fablab-alessandria/)
+se vuoi saperne di più su cosa è un FabLab clicca [qua](https://www.lab121.org/fablab-alessandria/)
 
 - [Indice](Indice)
 
