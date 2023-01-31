@@ -3,12 +3,12 @@
 Per accendere la laser Cut sono necessari questi passagi:
 
 - [Iniziare](#iniziare)
-  - [Accensione sistema di raffreddamento](#accensione-sistema-di-raffreddamento)
-  - [Accensione/Caricamento compressore](#accensionecaricamento-compressore)
-  - [Accensione Ventole di areazione](#accensione-ventole-di-areazione)
+- [Accensione sistema di raffreddamento](#accensione-sistema-di-raffreddamento)
+- [Accensione/Caricamento compressore](#accensionecaricamento-compressore)
+- [Accensione Ventole di areazione](#accensione-ventole-di-areazione)
   - [Accensione Lasercut](#accensione-lasercut)
-  - [Importare un progetto](#importare-un-progetto)
-  - [Software Lasercut 5.3](#software-lasercut-53)
+- [Importare un progetto](#importare-un-progetto)
+- [Software Lasercut 5.3](#software-lasercut-53)
 
 ## Accensione sistema di raffreddamento ##
 
@@ -41,9 +41,7 @@ E' sufficiente girare la chiave di accensione verso destra
 
 ## Importare un progetto ##
 
-Il software della LaseCut può Importare vari formati vettoriali, per lo più noi usiamo i formati `.dxf`, `.svg` che si possono creare
-con software di grafica vettoriale tipo: `Adobe, Illustrator` (Windows/Mac), `InkScape` (Linux). Inoltre può aprire i file di tipo `.ecp` che sono 
-il formato specifico del software [lasercut5.3](#software-lasercut-53)
+Il software della LaseCut può Importare vari formati vettoriali, per lo più noi usiamo il formati `.dxf` (Autocad R12 funziona, R14 ha qualche problema) che si può creare con un software di grafica vettoriale tipo: `Adobe, Illustrator`, `Affinity Design` (Windows/Mac), `InkScape` (Linux). Inoltre può aprire i file di tipo `.ecp` che sono il formato specifico del software [lasercut5.3](#software-lasercut-53)
 
 1. Una volta che il file è pronto si può copiare su di una chiavetta o Google Drive Condiviso e caricare nel [PC-LASER](strumenti#pc-laser). 
 2. Aprire il programma cliccando l'icona `Lasercur5.3` 
@@ -84,4 +82,4 @@ Funzioni da sapere
 | --------- | ------------- |
 | Sequenza | è l'ordine con cui vengono eseguiti i `layer` elencati in altro a destra, ordine va dall'alto al basso (top-down) |
 | Engrave  | incisione fatta dal laser |
-| Scan Gap | distanza tra le incisioni dell' `engrave` | 
+| Scan Gap | distanza tra le incisioni dell' `engrave` (es: 0.1 .Se il valore è troppo grande si vedranno delle righe separate) | 
